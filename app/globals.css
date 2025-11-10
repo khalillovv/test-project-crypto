@@ -28,3 +28,9 @@ body {
 .recharts-tooltip-label {
 	color: black;
 }
+
+.recharts-wrapper,
+.recharts-wrapper svg {
+	outline: none;
+	-webkit-tap-highlight-color: transparent;
+}
